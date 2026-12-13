@@ -1,1 +1,1 @@
-Redirects to [frcteam5827.com](frcteam5827.com)
+Redirects to [frcteam5827.com](https://frcteam5827.com)
